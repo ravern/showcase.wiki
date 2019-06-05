@@ -1,1 +1,1 @@
-Contains API documentation.
+Documentation for this project.

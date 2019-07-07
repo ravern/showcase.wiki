@@ -19,6 +19,8 @@ Configures the current set of projects being displayed.
 }
 ```
 
+_Note: If `all` is passed as a `tag`, the rest of the `tags` will be ignored, and all the projects will be fetched._
+
 ### Response
 
 ```json
